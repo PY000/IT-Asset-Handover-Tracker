@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="c88990f447211f10f02e27e1d16d43e8" extends="task" label="Asset Handover" max_length="40" name="x_1802994_it_ass_0_asset_handover" type="collection">
+        <element label="Serial Number" max_length="40" name="serial_number" type="string"/>
+        <element label="Expected Return Date" max_length="40" name="expected_return_date" type="glide_date"/>
+        <element choice="3" label="Device Type" max_length="40" name="device_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Accessory" sequence="2" value="accessory"/>
+                <element inactive_on_update="false" label="Monitor" sequence="1" value="monitor"/>
+                <element inactive_on_update="false" label="Laptop" sequence="0" value="laptop"/>
+            </choice>
+        </element>
+        <element label="Asset Tag" max_length="40" name="asset_tag" type="string"/>
+    </element>
+</database>
